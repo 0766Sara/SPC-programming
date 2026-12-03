@@ -1,0 +1,9 @@
+#include<stdio.h>
+#include<string.h>
+int main() {
+
+    char ch[40];
+    scanf("%s", ch);
+    int len = strlen(ch);
+    printf("length = %d", len);
+}
